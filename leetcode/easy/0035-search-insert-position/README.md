@@ -48,9 +48,9 @@ Output: 4
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms  
-**Memory:** 8.2 MB  
-**Submitted:** 2026-12-02T18:50:08.962Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 9 MB (beats 8.12%)  
+**Submitted:** 2026-12-02T18:50:14.416Z  
 
 ```c
 int searchInsert(int* nums, int numsSize, int target) {
